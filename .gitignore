@@ -1,0 +1,20 @@
+# Backend (Maven / Java)
+target/
+*.class
+
+# Android (Gradle / Kotlin)
+.gradle/
+build/
+.kotlin/
+local.properties
+*.iml
+.cxx/
+.externalNativeBuild/
+
+# IDE
+.idea/
+.DS_Store
+
+# Secretos
+.env
+*.env
